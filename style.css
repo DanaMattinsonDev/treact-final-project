@@ -1462,7 +1462,7 @@ MOBILE RESPONSIVENESS ↓
   }
 }
 @media (max-width: 1024px) {
-  .nav__links {
+  .nav__link {
     display: none;
   }
   .btn__menu {
